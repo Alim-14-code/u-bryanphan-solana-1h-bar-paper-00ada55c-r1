@@ -1,0 +1,5 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Alim-14-code/u-bryanphan-solana-1h-bar-paper-00ada55c-r1/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Alim-14-code/u-bryanphan-solana-1h-bar-paper-00ada55c-r1/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c)
+
+Title: Washout Rider, Cash Default — Solana 1H Bars. Short strategy description: cash default; buy 24h washouts ret24<=-5% up to 5 seats at 22% equity; exits TP +4.2%, stop -2.2%, trail 1.8% after +1.5%, ret6<-2%, 22-bar max hold, 4-bar cooldown; one-time leaders basket top4 ret6 when median ret6>0 and flat; SOL heartbeat 5% to reach 8 trades. Run note: node main.ts speaks agent-fun/bars-replay/v1 on stdin/stdout. MIT license note.
